@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+*.exe
+*.log
+package-lock.json
+.gemini/
+video-download-backend-skeleton/
